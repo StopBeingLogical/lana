@@ -1,0 +1,24 @@
+# Binaries
+lana
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test coverage
+*.test
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Session data & temporary files
+session.jsonl
+
+# OS files
+.DS_Store
+Thumbs.db
